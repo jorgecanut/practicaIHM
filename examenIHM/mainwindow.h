@@ -2,6 +2,7 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QStringListModel>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -17,7 +18,14 @@ public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
 
+private slots:
+    void ponerNumero();
+
 private:
     Ui::MainWindow *ui;
+    int numerosEscritos;
+    bool nueve;
+    QString numero;
+    QStringListModel *model;
 };
 #endif // MAINWINDOW_H
